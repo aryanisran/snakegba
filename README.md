@@ -7,7 +7,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Game%20Boy%20Advance-5A4FCF?style=flat-square&logo=nintendo-gamecube&logoColor=white)](https://en.wikipedia.org/wiki/Game_Boy_Advance)
 [![Language](https://img.shields.io/badge/Language-C-00599C?style=flat-square&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue?style=flat-square)](LICENSE)
-[![Play on itch.io](https://img.shields.io/badge/Play-itch.io-FA5C5C?style=flat-square&logo=itch.io&logoColor=white)](https://asdeph.itch.io/snake-gba)
+[![Play on itch.io](https://img.shields.io/badge/Play-itch.io-FA5C5C?style=flat-square&logo=itch.io&logoColor=white)](https://aryanisran.itch.io/snake-gba)
 
 ![Snake GBA Gameplay](images/GBA.gif)
 
@@ -19,7 +19,7 @@
 
 **Snake GBA** is a homebrew Game Boy Advance game developed to explore low-level game programming without an engine. Written in C using the **TONC** library and **devkitARM**, it renders directly to the GBA's bitmap display in Mode 3 (`240×160`) on a `24×16` grid of `10×10` pixel cells.
 
-- **Play / Download ROM:** [Snake GBA on itch.io](https://asdeph.itch.io/snake-gba)
+- **Play / Download ROM:** [Snake GBA on itch.io](https://aryanisran.itch.io/snake-gba)
 
 ---
 
